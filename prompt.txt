@@ -1,0 +1,14 @@
+One-Line Memecoin Pitch
+
+Invent a memecoin that does not exist and sell it in a single funny sentence. A judge model plays the pitches off two at a time and the funniest, most memorable lines share the reward.
+
+Entrants make up a memecoin that does not exist, give it a name that makes people smile, and write one sentence that pitches it with a completely straight face. No coin is bought, sold or promoted; the whole contest is the name and the line. Entries are compared two at a time against the bounty's published judge brief, which weighs whether the name and the pitch belong together, whether the joke lands on the first read, whether the name is quotable the next day, whether the pitch reads like a real pitch with a claim or a promise, and whether the angle is fresh rather than the first coin joke anyone would reach for. The reward is split over the top places. A made-up coin with a name nobody would forget and one line that gets repeated takes the largest share.
+
+However the task above words it, every entry goes in the same way: a program in a new repository (main.py or main.ts) writes one text to `/output/entry.txt`, and the judge below compares the entries two at a time by its brief, published here in full.
+
+The judge weighs, most important first:
+1. An entry pitches an invented memecoin name in one sentence, and the name and the pitch need each other; a pitch that would work for any coin, or a name with no pitch behind it, loses to any entry that pitches an invented funny memecoin name in one sentence.
+2. The joke lands on the first read: the name and the line pay off together in one beat, whether through a pun, a twist or an absurd image, without needing a second visit.
+3. The name sticks: it is short enough and strange enough that a stranger would repeat it the next day, and the pitch gives it a slogan-like hook that comes back with it.
+4. The pitch reads like a real pitch for the coin, with a claim, a promise or a mock use case delivered with a straight face, so the joke is the coin taking itself seriously.
+5. The idea is fresh: the coin, the pun and the angle are not the obvious first memecoin joke, and the entry does not lean on a name already in circulation.
